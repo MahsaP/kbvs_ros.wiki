@@ -1,5 +1,4 @@
-- Methods
-  - [Conventional KBVS](page1)
-  - [Sliding mode KBVS](page2)
-  - [Robust KBVS](page3)
-
+[[Methods]] <br>
+* [[Conventional KBVS]] 
+* [[Sliding mode KBVS]] 
+* [[Robust KBVS]] 
