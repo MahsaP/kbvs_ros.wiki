@@ -1,7 +1,7 @@
 [[Home]] <br>
 [[Methods]] <br>
-* [[Conventional KBVS]] 
 * [[Sliding mode KBVS]] 
+* [[Conventional KBVS]] 
 * [[Robust KBVS]]
 
 [[Tips]] <br> 
